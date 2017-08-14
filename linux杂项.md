@@ -14,3 +14,5 @@ apt-get install init
 apt-get install gdm/kdm/xdm  (gnome/kde/xface)
 apt-get install ubuntu-desktop
 kpkg -reconfig gdm
+
+假设所有人都是好人，你会发现一个好人也没有。假设所有人都是坏人，你会发现也许不是那么坏。自娱自乐。少一写同情心。有的时候善业有善报，有时相反。
