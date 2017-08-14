@@ -50,3 +50,20 @@ define filechk_version.h
 	 echo '#define LINUX_VERSION_CODE KERNEL_VERSION(2,6,29)';
 	)
 endef
+
+
+
+
+Error:
+include/linux/coda.h:223: error: expected specifier-qualifier-list before 'u_quad_t'
+make[2]: *** [fs/coda/psdev.o] 错误 1
+make[1]: *** [fs/coda] 错误 2
+make: *** [fs] 错误 2
+
+fix:
+#ifdef aligned_u64
+#undef aligned_u64
+#endif
+#define aligned_u64 unsigned long long __attribute__((aligned(64)))
+仍然:
+只建立一下几个链接就ok了:ar g++ gcc ld nm objcopy objdump
