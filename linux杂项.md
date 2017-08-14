@@ -1,0 +1,16 @@
+[root 登陆GDM提示错误]Error found when loading /root/.profile stdin: is no a tty.
+As a result the session will not be configured corrently.
+
+/root/.profile
+# mesg n
+tty -s && mesg n
+
+init 6
+
+
+
+安装桌面GNOME
+apt-get install init
+apt-get install gdm/kdm/xdm  (gnome/kde/xface)
+apt-get install ubuntu-desktop
+kpkg -reconfig gdm
