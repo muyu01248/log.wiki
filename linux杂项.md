@@ -15,6 +15,15 @@ apt-get install gdm/kdm/xdm  (gnome/kde/xface)
 apt-get install ubuntu-desktop
 kpkg -reconfig gdm
 
+shell->集中,对编写的代码文件和操作集中起来，方便记忆和重复执行。
+adb logcat->排错用
+空格与TAB不能一起使用，这个错误耽误一天时间。
+
+无所欲，工作就轻松，安静很多。
+
+
+github:ITBoy/book
+
 假设所有人都是好人，你会发现一个好人也没有。假设所有人都是坏人，你会发现也许不是那么坏。自娱自乐。少一写同情心。有的时候善业有善报，有时相反。
 
 
